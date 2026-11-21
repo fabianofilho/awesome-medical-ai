@@ -15,14 +15,25 @@
 
 ---
 
-## Novidades -- Semana de 19-26 set 2026
+## Novidades -- Semana de 15-21 nov 2026
 
 > Adicionados automaticamente pela curadoria semanal (awesome-medical-ai).
 
-### Papers (1 novo)
+### Papers (2 novos)
 
-**Imagem Medica e Colaboracao Humano-IA:**
-- [Learning to Defer with Guidance on Real World Medical Data](https://arxiv.org/abs/2609.26384) -- Sun, Strong, Noble (Oxford) — primeiro estudo de Learning to Defer (L2D) em dados reais de imagem medica com multiplas anotacoes humanas; avalia o roteamento automatico entre predicao autonoma e especialista humano no dataset Collab-CXR de raio-X de torax multirrótulo. (arXiv 2609.26384, 22 Set 2026)
+**IA Agentiva em Pesquisa Biomedica:**
+- [OpenScientist: framework agentivo open-source para descoberta biomedica](https://ukdri.ac.uk/publications/openscientist-evaluating-open-agentic-ai-co-scientist-accelerate-biomedical-discovery) -- Avaliado em 4 estudos de caso clinicos incluindo analise de biomarcadores em Alzheimer; Apache 2.0, roda air-gapped com modelos open-weight; completa em minutos analises que levariam semanas. (Nature Medicine, 16 Nov 2026)
+
+**Imagem Medica e Cancer:**
+- [A Meta-Research Review of Statistical Practices for Image-Reliant AI Tools Predicting Lung Cancer Outcomes](https://ai.nejm.org/toc/ai/3/11) -- Revisao de praticas estatisticas em modelos de IA baseados em imagem para cancer de pulmao; chama por design mais rigoroso, conjuntos de teste externos e relatorios padronizados. (NEJM AI Vol. 3 No. 11, 16 Nov 2026)
+
+### Ferramentas (1 nova)
+
+- [GE HealthCare Critical Care Suite 3.0](https://zenopa.com/news/ge-healthcare-lands-fda-clearance-for-on-device-feeding-tube-ai) -- Deteccao de sonda de alimentacao com IA, FDA 510(k) cleared em 17 Nov 2026; roda on-device no equipamento de raio-X mobile sem internet.
+
+### Eventos (1 novo)
+
+- **RSNA 2026** -- 29 Nov - 3 Dez 2026, McCormick Place, Chicago. Principal congresso anual de radiologia com forte programacao de IA em imaging. [Site](https://www.rsna.org/annual-meeting)
 
 ### Ferramentas e Repositorios (2 novos)
 

@@ -1,5 +1,6 @@
 # Eventos & Conferencias
 
+- **RSNA 2026 (Radiological Society of North America)** — 29 Nov - 3 Dez 2026, McCormick Place, Chicago, IL. Principal congresso anual de radiologia com forte programacao de IA em imaging: ML, diagnostico por IA, regulacao e implementacao clinica. [Site](https://www.rsna.org/annual-meeting)
 - **HealthAI2026 — Precision Medicine & AI Healthcare** — 27-28 Jul 2026, Praga, Republica Tcheca. Reuniao global de clinicos, pesquisadores, lideres em saude, inovadores em IA e formuladores de politicas para debater medicina de precisao e IA clinica. [Site](https://healthai.pagesconferences.org/)
 - **MLHC 2026 (Machine Learning for Healthcare)** — 12-14 Ago 2026. Principal venue academico para ML aplicado a saude; proceedings arquivais; decisoes de aceitacao notificadas em Jul 2026. [Site](https://mlhc.org/)
 - **AIiH 2026 (International Conference on Artificial Intelligence in Healthcare)** — 26-28 Ago 2026, Imperial College Londres. Plataforma proeminente para pesquisadores e praticantes que aplicam IA moderna na saude. [Site](https://aiih.cc/)
