@@ -15,6 +15,36 @@
 
 ---
 
+## Novidades -- Semana de 22-28 nov 2026
+
+> Adicionados automaticamente pela curadoria semanal (awesome-medical-ai).
+
+### Papers (2 novos)
+
+**Benchmarking de Video Medico:**
+- [Evidence-Aligned Benchmarking and Learning for Medical Video Language Models](https://arxiv.org/abs/2611.34465) -- Propoe framework de benchmark e treinamento alinhado a evidencias clinicas para modelos de linguagem-visao aplicados a video medico; avalia lacunas entre desempenho em video geral e video clinico. (arXiv:2611.34465, 25 Nov 2026)
+
+**Agentes para Ensaios Clinicos:**
+- [TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions](https://neurips.cc/virtual/2026/poster/139604) -- Benchmark de 400 tarefas de analise clinica em design, suposicoes e contexto: GPT-5.4 acertou estimand/metodo em apenas 215/400 e plano de amostragem em 161/400, mostrando que agentes executam analises mas falham nas decisoes que as motivam. (NeurIPS 2026)
+
+### Ferramentas e Repositorios
+
+Sem novidades confirmadas nesta semana.
+
+### Datasets
+
+Sem novidades nesta semana.
+
+### Eventos (3 novos)
+
+- **ISMAI 2026** -- 3-4 Dez 2026, Aula Magna CTO, AOU Careggi, Florenca, Italia. Simposio internacional de IA medica organizado pela International Society of Medical AI; clinician-led e vendor-neutral; 6 sessoes sobre governanca, validacao e educacao; 12 creditos CME/CPD (EACCME/UEMS). [Site](https://med.uzh.ch/en/news-events/news/260709-ismai-2026-medical-ai-florence.html)
+
+- **3rd Annual AI in Medicine Symposium** -- 11-12 Dez 2026, Cedars-Sinai, Los Angeles. Co-organizado por Cedars-Sinai e University Health Network (UHN Toronto); reune especialistas globais em implementacao clinica de IA. [Site](https://www.cedars-sinai.org/newsroom/cedars-sinai-and-university-health-network-advance-ai-in-healthcare/)
+
+- **Advances in AI at Karolinska Institutet 2026** -- 2 Dez 2026, Biomedicum, Estocolmo (8h30-13h). Evento de um dia organizado pelo Centro de Inovacao em IA do KI com pesquisadores e clinicos suecos. [Site](https://ki.se/forskning/forskningsomraden-centrum-och-natverk/forskningscentrum/centrum-for-ai-innovation/program-advances-in-ai-at-ki-2026)
+
+---
+
 ## Novidades -- Semana de 15-21 nov 2026
 
 > Adicionados automaticamente pela curadoria semanal (awesome-medical-ai).
