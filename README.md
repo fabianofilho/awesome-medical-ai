@@ -15,38 +15,31 @@
 
 ---
 
-## Novidades -- Semana de 15-21 nov 2026
+## Novidades -- Semana de 28 nov - 5 dez 2026
 
 > Adicionados automaticamente pela curadoria semanal (awesome-medical-ai).
 
 ### Papers (2 novos)
 
-**IA Agentiva em Pesquisa Biomedica:**
-- [OpenScientist: framework agentivo open-source para descoberta biomedica](https://ukdri.ac.uk/publications/openscientist-evaluating-open-agentic-ai-co-scientist-accelerate-biomedical-discovery) -- Avaliado em 4 estudos de caso clinicos incluindo analise de biomarcadores em Alzheimer; Apache 2.0, roda air-gapped com modelos open-weight; completa em minutos analises que levariam semanas. (Nature Medicine, 16 Nov 2026)
+- [DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis](https://arxiv.org/abs/2612.01020) -- Benchmark que avalia como LLMs equilibram prevalência de doenças com evidência individual do paciente no diagnóstico clínico; 25 modelos open-weight testados em 984 casos de 82 doenças em nove sistemas orgânicos. (arXiv 2612.01020, Dez 2026)
 
-**Imagem Medica e Cancer:**
-- [A Meta-Research Review of Statistical Practices for Image-Reliant AI Tools Predicting Lung Cancer Outcomes](https://ai.nejm.org/toc/ai/3/11) -- Revisao de praticas estatisticas em modelos de IA baseados em imagem para cancer de pulmao; chama por design mais rigoroso, conjuntos de teste externos e relatorios padronizados. (NEJM AI Vol. 3 No. 11, 16 Nov 2026)
+- [Is medicine ready for agentic AI?](https://www.nature.com/articles/s41591-026-04795-8) -- Revisão anual da Nature Medicine que examina o avanço de sistemas de IA autônomos da descoberta de fármacos para fluxos hospitalares, discutindo supervisão clínica, segurança e responsabilidade. (David Adam, Nature Medicine, 3 Dez 2026)
 
-### Ferramentas (1 nova)
+### Ferramentas e Repositórios (3 novos)
 
-- [GE HealthCare Critical Care Suite 3.0](https://zenopa.com/news/ge-healthcare-lands-fda-clearance-for-on-device-feeding-tube-ai) -- Deteccao de sonda de alimentacao com IA, FDA 510(k) cleared em 17 Nov 2026; roda on-device no equipamento de raio-X mobile sem internet.
+- [MedGemma 2 (Google)](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) -- Nova versão open-source do modelo médico do Google, construída sobre Gemma 4; adiciona native tool calling para SQL/FHIR, grounding em fontes como PubMed, e dois tamanhos: 26B MoE para servidores e E4B para dispositivos móveis offline. (Google Research, 3 Dez 2026)
 
-### Eventos (1 novo)
+- [Sage-Med-Harness (Shanghai AI Lab)](https://arxiv.org/abs/2612.02356) -- Framework open-source para construção de agentes médicos a partir de 10.857+ componentes padronizados em 14 domínios clínicos; avaliado em cinco estudos de caso cobrindo oncologia, genômica, diagnóstico e patologia digital. (arXiv 2612.02356, Dez 2026)
 
-- **RSNA 2026** -- 29 Nov - 3 Dez 2026, McCormick Place, Chicago. Principal congresso anual de radiologia com forte programacao de IA em imaging. [Site](https://www.rsna.org/annual-meeting)
-
-### Ferramentas e Repositorios (2 novos)
-
-- **[Abridge — VA Enterprise Contract](https://www.abridge.com/press-release/va-enterprise-contract)** (22 Set 2026) -- VA dos EUA selecionou Abridge para contrato de scribe ambient de IA de ate US$775,7 milhoes por cinco anos, cobrindo mais de 75 centros medicos; ja operacional em atencao primaria e 12 especialidades cirurgicas no sistema VA.
-- **[Heidi Health — $340M](https://siliconangle.com/2026/09/22/heidi-health-nabs-340m-to-deepen-adoption-of-ai-agents-within-health-systems-globally/)** (22 Set 2026) -- startup de AI scribe/care partner levantou US$340 milhoes (Series C $100M + $240M growth investment pela General Catalyst) atingindo valorizacao de US$900 milhoes; 2,8 milhoes de interacoes de pacientes por semana em 110 linguas; expansao para agentes clinicos alem da documentacao.
+- [Mediwhale Dr. Noon CVD — FDA 510(k)](https://www.visionmonday.com/eyecare/health-watch/article/mediwhale-announces-first-fda-510k-clearance-for-its-retinal-ai-cardiovascular-risk-assessment-software/) -- Clearance FDA para software que estima risco cardiovascular aterosclerótico em 10 anos a partir de imagens de fundo de olho; primeira aprovação da Mediwhale para avaliação de risco CV por IA retinal. (Dez 2026)
 
 ### Datasets
 
 Sem novidades nesta semana.
 
-### Eventos
+### Eventos (1 novo)
 
-Sem novidades nesta semana.
+- **NeurIPS 2026 — Workshops de IA Médica** -- 11-12 Dez 2026, Sydney (e Atlanta). Destaque para GenAI4Health 3ª edição (agentic systems, clinical trust, 12 Dez, Sydney) e Medical Reasoning with Vision Language Foundation Models (12 Dez, Sydney). [Programa oficial](https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/)
 
 ---
 

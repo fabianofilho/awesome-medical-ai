@@ -1,5 +1,6 @@
 # Eventos & Conferencias
 
+- **NeurIPS 2026 — Workshops de IA Médica** — 11-12 Dez 2026, Sydney e Atlanta. Destaque para GenAI4Health 3ª edição (agentic systems, clinical trust, 12 Dez, Sydney) e Medical Reasoning with Vision Language Foundation Models (12 Dez, Sydney); também em cartaz WMHS (World Models for High-Stakes Health) e AIM-NeurIPS (Agentic Intelligence for Medical Imaging). [Programa oficial](https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/)
 - **RSNA 2026 (Radiological Society of North America)** — 29 Nov - 3 Dez 2026, McCormick Place, Chicago, IL. Principal congresso anual de radiologia com forte programacao de IA em imaging: ML, diagnostico por IA, regulacao e implementacao clinica. [Site](https://www.rsna.org/annual-meeting)
 - **HealthAI2026 — Precision Medicine & AI Healthcare** — 27-28 Jul 2026, Praga, Republica Tcheca. Reuniao global de clinicos, pesquisadores, lideres em saude, inovadores em IA e formuladores de politicas para debater medicina de precisao e IA clinica. [Site](https://healthai.pagesconferences.org/)
 - **MLHC 2026 (Machine Learning for Healthcare)** — 12-14 Ago 2026. Principal venue academico para ML aplicado a saude; proceedings arquivais; decisoes de aceitacao notificadas em Jul 2026. [Site](https://mlhc.org/)
